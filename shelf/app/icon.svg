@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a5b3c"/><stop offset="1" stop-color="#4a2618"/></linearGradient></defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/>
+  <rect x="224" y="316" width="108" height="384" rx="18" fill="#e8575a"/>
+  <rect x="242" y="368" width="72" height="22" rx="11" fill="#ffffff" opacity="0.75"/>
+  <rect x="242" y="620" width="72" height="22" rx="11" fill="#ffffff" opacity="0.75"/>
+  <rect x="346" y="250" width="124" height="450" rx="18" fill="#f6c453"/>
+  <rect x="364" y="302" width="88" height="22" rx="11" fill="#ffffff" opacity="0.75"/>
+  <rect x="364" y="620" width="88" height="22" rx="11" fill="#ffffff" opacity="0.75"/>
+  <rect x="484" y="350" width="98" height="350" rx="18" fill="#4fb59a"/>
+  <rect x="502" y="402" width="62" height="22" rx="11" fill="#ffffff" opacity="0.75"/>
+  <rect x="502" y="620" width="62" height="22" rx="11" fill="#ffffff" opacity="0.75"/>
+  <g transform="rotate(-15 718 700)">
+  <rect x="610" y="300" width="108" height="400" rx="18" fill="#5b8def"/>
+  <rect x="628" y="352" width="72" height="22" rx="11" fill="#ffffff" opacity="0.75"/>
+  <rect x="628" y="620" width="72" height="22" rx="11" fill="#ffffff" opacity="0.75"/>
+  </g>
+  <rect x="184" y="700" width="656" height="58" rx="22" fill="#fff3e0"/>
+</svg>
