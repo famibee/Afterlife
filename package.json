@@ -29,8 +29,8 @@
     "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
     "tauri": "tauri",
     "start": "tauri dev",
-    "build:mac": "PATH=\"$HOME/.cargo/bin:$PATH\" tauri build --target universal-apple-darwin",
-    "build:win": "tauri build",
+    "build:mac": "cd lockstep && PATH=\"$HOME/.cargo/bin:$PATH\" npm run tauri build -- --target universal-apple-darwin",
+    "build:win": "cd lockstep && npm run tauri build",
     "build:shelf": "cd shelf && npm run app:build"
   }
 }
